@@ -1,4 +1,4 @@
 ## Ingredients
 - avocado
-- lime
+- limes
 - salt
